@@ -1,0 +1,12 @@
+AETHER-1: Personal Voice Assistant
+AETHER-1 is a functional voice assistant prototype built to handle real-time chat and speech synthesis. The project focuses on integrating multiple APIs and solving browser-side audio restrictions.
+🛠 Features & Technical Fixes
+API Swapping: Originally built with OpenAI, but migrated to Groq (Llama-3.3-70B) due to quota limits to keep the system running.
+Voice Output: Integrated ElevenLabs API for text-to-speech conversion.
+Audio Unlock Protocol: Added an 'Activate' splash screen because browsers block auto-playing audio unless a user clicks the screen first.
+Status Monitoring: Built a UI that shows 'Partial Connection' if the voice API fails while the text API is still working.
+🏗 How it was built
+UI Setup: Created a dark-themed J.A.R.V.I.S. style interface on v0.
+Logic Update: Replaced OpenAI routes with Groq SDK when the 'Insufficient Quota' error appeared.
+Speech Debugging: Fixed an issue where the assistant was replying in text but staying silent by forcing the AudioContext to resume on user interaction.
+Error Handling: Added alerts for ElevenLabs API errors to track character limit exhaustion.
