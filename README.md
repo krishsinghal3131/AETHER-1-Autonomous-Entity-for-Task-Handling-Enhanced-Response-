@@ -1,0 +1,2 @@
+# AETHER-1-Autonomous-Entity-for-Task-Handling-Enhanced-Response-
+AETHER-1 is a next-gen, low-latency AI companion built on Groq Llama-3.3 for lightning-fast cognition. It fuses high-fidelity ElevenLabs voice synthesis with a futuristic J.A.R.V.I.S. inspired UI. Featuring real-time speech recognition and an interactive "Initialize" protocol to bypass browser audio blocks. Experience future of human-AI interaction
